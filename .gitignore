@@ -1,0 +1,18 @@
+# Virtual Environment
+.venv/
+
+# Environment Variables
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Database
+civicpulse.db
+
+# Uploads
+uploads/*
+
+# VS Code
+.vscode/
